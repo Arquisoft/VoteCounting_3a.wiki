@@ -8,4 +8,6 @@ TDD - Pruebas unitarias y pruebas de integración (pruebas mas amplias probando 
 
 BDD - Las pruebas de aceptación lo mas correcto seria hacerlas automatizadas. Demos molonas automáticas.
 
-Existe nuevos sistemas para pasar las historias de usuario directamente a código para pruebas. Uno de esos sistemas es ![](http://cdn.slidesharecdn.com/ss_thumbnails/cucumber-091216082902-phpapp02-thumbnail-4.jpg?cb=1260952219).
+Existe nuevos sistemas para pasar las historias de usuario directamente a código para pruebas. Uno de esos sistemas es:
+
+![](http://cdn.slidesharecdn.com/ss_thumbnails/cucumber-091216082902-phpapp02-thumbnail-4.jpg?cb=1260952219)
