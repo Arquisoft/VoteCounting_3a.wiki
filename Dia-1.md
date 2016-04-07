@@ -1,4 +1,4 @@
-# Reunión 1
+# Notas de clase
 
 ![](http://diarioti.com/wp-content/uploads/2015/02/shutterstock_253372720_Moon-Light-PhotoStudio_software_sdn.jpg)
 
@@ -17,3 +17,6 @@ Las historias de usuario deben ser legibles por experto del dominio.
 Tenemos en el código ejemplos de historias con cucumber en src/test/resources/features/ . ¡Mediante lenguaje natural se convierte a código!
 ![](https://media.giphy.com/media/zIwIWQx12YNEI/giphy.gif)
 
+
+
+# Reunión 1
