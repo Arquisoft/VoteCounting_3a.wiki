@@ -1,0 +1,1 @@
+Asignado a una Tarea. https://github.com/Arquisoft/VoteCounting_3a/issues/8
