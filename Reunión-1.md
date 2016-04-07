@@ -17,5 +17,3 @@ Las historias de usuario deben ser legibles por experto del dominio.
 Tenemos en el código ejemplos de historias con cucumber en src/test/resources/features/ . ¡Mediante lenguaje natural se convierte a código!
 ![](https://media.giphy.com/media/zIwIWQx12YNEI/giphy.gif)
 
-
-
