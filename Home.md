@@ -6,8 +6,7 @@
 
 Este trabajo arquitectonico sera desarrollado por:
 
-Amir Housein Tofigh Halati
-Carlos Lopez de Juan
-David González García
-Raúl Barba Tamargo
-***
+1. * 1. * 1. Amir Housein Tofigh Halati
+1. * 1. * 1. Carlos Lopez de Juan
+1. * 1. * 1. David González García
+1. * 1. * 1. Raúl Barba Tamargo
