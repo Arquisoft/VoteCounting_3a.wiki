@@ -22,3 +22,5 @@ Tenemos en el código ejemplos de historias con cucumber en src/test/resources/f
 Existe una grabadora de macros para selenium como plugin de firefox. Selenium IDE. [Selenium](http://www.seleniumhq.org/)
 
 Esta bien saberlo después de entregar SDI. ![](http://mashable.com/wp-content/uploads/2013/07/crying-waterfalls.gif) 
+
+Si se realizan pruebas con selenium, usarlo con travis para no tener que esperar por el firefox.
