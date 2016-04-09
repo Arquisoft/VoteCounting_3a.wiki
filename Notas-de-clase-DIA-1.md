@@ -27,6 +27,8 @@ Si se realizan pruebas con selenium, usarlo con travis para no tener que esperar
 
 
 
+`Vote Counting:`
+
 `A Labra le interesa  que hagamos la practica bien con buena arquitectura, buenos test y con buenos atributos de calidad a que tenga demasiada `
 `funcionalidad.(Es un prototipo)`
 
@@ -57,16 +59,12 @@ Si se realizan pruebas con selenium, usarlo con travis para no tener que esperar
 `Historias de usuario breves, deben ser legibles y aprobadas.`
 
 
-`Cucumber: Utiliza Gherkin que es el lenguaje para las historias de usuario http://cukes.info`
+`Cucumber: Utiliza Gherkin que es el lenguaje para las historias de usuario`
+ `http://cukes.info`
 `https://github.com/cucumber/cucumber-jvm `
 `http://cucumber.github.io/cucumber-eclipse/ (para ver colores)`
 `http:/www.mihai-nita.net/eclipse`
 
-`Usar selenium para los tests junto a cucumber`
- `5 o 6 historias de usuario`
+`Usar selenium para los tests junto a cucumber 5 o 6 historias de usuario en votingSystem0 ejemplo de uso selenium junto a cucumber`
 
-`en votingSystem0 ejemplo de uso selenium junto a cucumber`
-
-`Para enganchar selenium a travis, en .travis.yml cambiar before_cript a como esta en votingSystem0 `
-
-`en pom.xml las 4 lineas de 2.53.0 para que funcione en windows `
+Para enganchar selenium a travis, en .travis.yml cambiar before_cript a como esta en votingSystem0 en pom.xml las 4 lineas de 2.53.0 para que funcione en windows
