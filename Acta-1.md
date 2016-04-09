@@ -2,13 +2,11 @@
 ***
 
 ### Crear Historias de Usuario 
-
 ### Integrar selenium y travis
-
+### Sistema debe estar listo para comenzar el desarollo el sabado 9/4
 ### Buscar JS rest para mostrar 
-
 ### Renombrar paquetes en el proyecto
-
 ### Crear Modelo y acceso a BD
-
-### JS rest para mostrar debe estar funcionando
+### rest para mostrar debe estar funcionando
+### Servicio de LOGs ?? 
+### Fusionar notas de clase de todos los miembros del grupo. 
