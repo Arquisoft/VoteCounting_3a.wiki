@@ -26,7 +26,8 @@ Esta bien saberlo después de entregar SDI. ![](http://mashable.com/wp-content/u
 Si se realizan pruebas con selenium, usarlo con travis para no tener que esperar por el firefox.
 
 
-> Vote Counting: Notas tomadas por CARLOS
+> ## Vote Counting: Notas tomadas por CARLOS
+> 
 > A Labra le interesa  que hagamos la practica bien con buena arquitectura, buenos test y con buenos atributos de calidad a que tenga demasiada funcionalidad.(Es un prototipo)
 > Atributos de calidad > funcionalidad
 > 
