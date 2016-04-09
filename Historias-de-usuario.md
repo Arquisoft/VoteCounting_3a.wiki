@@ -14,7 +14,7 @@ Posibles palabras: total, votos, %, <img... >
 Posibles palabras: Json ?, votos, total, etc. 
 
 **Como** __ **quiero** Activar el recuento de votos y recibir confirmación de que se ha activado. 
-Posibles palabraS: Servicio, activado, etc. 
+Posibles palabras: Servicio, activado, etc. 
 
 **Como** __ **quiero** Desactivar el recuento de votos y recibir confirmación de que se ha Desactivado. 
-Posibles palabraS: Servicio, desactivado, etc. 
+Posibles palabras: Servicio, desactivado, etc. 
