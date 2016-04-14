@@ -28,4 +28,4 @@ Todos los miembros acudieron este día para reunirse.
      * `public void nombreQueReferenciaSuFuncion(int variableAutoexplicativa1, int variableAutoexplicativa2)` > David's Style.
 * Comentamos forma de ahorrar tiempo reaprovechando plantillas entre nosotros. 
 * ¡REFACTORIZAR!
-* David pregunto a Carlos "Eh tú ¡¿Que haces?!
+* David pregunto a Carlos "¡Eh tú! ¡¿Que haces?!"
