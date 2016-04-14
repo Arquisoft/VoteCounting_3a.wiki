@@ -1,3 +1,5 @@
 # Notas de clase DIA 2
 
 No es necesario ser bueno, tienes que parecer bueno. Saber vender.
+
+Las diapositivas tienen recursos para publicar las aplicaciones.
