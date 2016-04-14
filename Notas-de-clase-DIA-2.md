@@ -2,4 +2,4 @@
 
 No es necesario ser bueno, tienes que parecer bueno. Saber vender.
 
-Las diapositivas tienen recursos para publicar las aplicaciones.
+Las diapositivas tienen recursos para publicar las aplicaciones. Subir jar a BINTRAY, queda super molón y sube nota.
